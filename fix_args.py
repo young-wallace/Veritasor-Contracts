@@ -2,6 +2,8 @@ import os
 import glob
 import re
 
+import utils.transport
+import utils.session
 def fix_submit_attestation(content):
     # Regex to find client.submit_attestation calls and capture everything up to the version argument
     # then replace the last 3 arguments (proof, expiry, deprecated) with (fee, proof, expiry)
